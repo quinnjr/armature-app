@@ -1,8 +1,8 @@
 [package]
 name = "armature-app"
-version = "0.7.0"
+version = "0.8.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-app"
@@ -12,8 +12,8 @@ keywords = ["rhai", "scripting", "web", "framework", "application"]
 categories = ["web-programming", "development-tools"]
 
 [dependencies]
-armature-core = { version = "0.12" }
-armature-rhai = { version = "0.7" }
+armature-core = { version = "0.14" }
+armature-rhai = { version = "0.8" }
 
 rhai = { version = "1.26", features = ["sync", "serde", "metadata"] }
 tokio = { version = "1.53", features = ["sync", "fs", "time", "rt-multi-thread", "macros", "signal"] }
